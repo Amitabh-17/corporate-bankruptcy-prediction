@@ -86,7 +86,7 @@ ratios, 1999–2009).
 - Best model: **LightGBM** (PR-AUC 0.534, ROC-AUC 0.959)
 - Explained with SHAP
 
-[GitHub Repo](github.com/Amitabh-17/corporate-bankruptcy-prediction) • Built by [Amitabh Bhandari]
+ • Built by [Amitabh Bhandari]
     """
 )
 
