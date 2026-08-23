@@ -1,0 +1,77 @@
+{
+  "Quick Ratio": {
+    "min": 0.000441728936339528,
+    "default": 0.0073631886730539,
+    "max": 0.06453902558619165
+  },
+  "Continuous interest rate (after tax)": {
+    "min": 0.7796547500049822,
+    "default": 0.781633693951788,
+    "max": 0.7822554920138746
+  },
+  "Total debt/Total net worth": {
+    "min": 0.0004932563674663,
+    "default": 0.0055417248014298,
+    "max": 0.0393325855606926
+  },
+  "Allocation rate per person": {
+    "min": 0.00022885261481872,
+    "default": 0.0077899875530896,
+    "max": 0.16178956241894565
+  },
+  "Interest-bearing debt interest rate": {
+    "min": 0.0,
+    "default": 0.0003210321032103,
+    "max": 758199999.9999971
+  },
+  "Borrowing dependency": {
+    "min": 0.36963718146295,
+    "default": 0.372627677634802,
+    "max": 0.4002007680900414
+  },
+  "Continuous Net Profit Growth Rate": {
+    "min": 0.21661591151510567,
+    "default": 0.217597897635357,
+    "max": 0.21849561176059337
+  },
+  "ROA(B) before interest and depreciation after tax": {
+    "min": 0.371831468494031,
+    "default": 0.55168906258365,
+    "max": 0.7054606777664757
+  },
+  "Total Asset Growth Rate": {
+    "min": 0.000102109033299756,
+    "default": 6400000000.0,
+    "max": 9758199999.999996
+  },
+  "Current Liabilities/Equity": {
+    "min": 0.326501222528092,
+    "default": 0.329678742849431,
+    "max": 0.3540528039122827
+  },
+  "Persistent EPS in the Last Four Seasons": {
+    "min": 0.16436358135577236,
+    "default": 0.224260187198639,
+    "max": 0.33161826604897415
+  },
+  "Fixed Assets to Assets": {
+    "min": 0.00402311023263583,
+    "default": 0.19946892477224,
+    "max": 0.7875378781303053
+  },
+  "Non-industry income and expenditure/revenue": {
+    "min": 0.30236619366995393,
+    "default": 0.303525251131211,
+    "max": 0.30481293601577264
+  },
+  "Revenue per person": {
+    "min": 0.0022787479987661,
+    "default": 0.018462758691597,
+    "max": 0.2623061263457836
+  },
+  "Retained Earnings to Total Assets": {
+    "min": 0.8561952535418784,
+    "default": 0.937552052393016,
+    "max": 0.9705478284788052
+  }
+}

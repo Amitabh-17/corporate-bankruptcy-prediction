@@ -1,0 +1,33 @@
+{
+  "top_15_shap_features": [
+    "Quick Ratio",
+    "Continuous interest rate (after tax)",
+    "Total debt/Total net worth",
+    "Allocation rate per person",
+    "Interest-bearing debt interest rate",
+    "Borrowing dependency",
+    "Continuous Net Profit Growth Rate",
+    "ROA(B) before interest and depreciation after tax",
+    "Total Asset Growth Rate",
+    "Current Liabilities/Equity",
+    "Persistent EPS in the Last Four Seasons",
+    "Fixed Assets to Assets",
+    "Non-industry income and expenditure/revenue",
+    "Revenue per person",
+    "Retained Earnings to Total Assets"
+  ],
+  "n_matching_classical_theory": 5,
+  "matching_features": [
+    "Total debt/Total net worth",
+    "Borrowing dependency",
+    "ROA(B) before interest and depreciation after tax",
+    "Current Liabilities/Equity",
+    "Retained Earnings to Total Assets"
+  ],
+  "examples": {
+    "true_positive_example_row": 54,
+    "true_positive_proba": 0.871489391740606,
+    "true_negative_example_row": 0,
+    "true_negative_proba": 1.9275266292580267e-06
+  }
+}

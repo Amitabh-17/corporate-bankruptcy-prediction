@@ -1,0 +1,10 @@
+,pr_auc,roc_auc,f1,recall,precision,mcc
+LightGBM (class-weighted),0.5343,0.9586,0.4865,0.4091,0.6,0.4819
+XGBoost + SMOTE,0.5331,0.9532,0.5161,0.5455,0.4898,0.4999
+XGBoost + ADASYN,0.5292,0.9537,0.5,0.5227,0.4792,0.4831
+Random Forest (class-weighted),0.5118,0.9493,0.3273,0.2045,0.8182,0.4011
+XGBoost (scale_pos_weight),0.5065,0.959,0.4835,0.5,0.4681,0.466
+XGBoost + RandomUnderSampler,0.4417,0.9504,0.2857,0.8864,0.1703,0.351
+"Logistic Regression (all features, class-weighted)",0.4284,0.9493,0.3348,0.8864,0.2063,0.3952
+MLP Neural Net (+ SMOTE),0.3482,0.9393,0.4468,0.4773,0.42,0.4281
+Altman_5_LogReg (classical baseline),0.3475,0.9301,0.2888,0.9091,0.1717,0.3581

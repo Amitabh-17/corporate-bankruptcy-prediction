@@ -1,0 +1,30 @@
+{
+  "train_shape": [
+    5455,
+    94
+  ],
+  "test_shape": [
+    1364,
+    94
+  ],
+  "train_class_balance": {
+    "0": 0.9677,
+    "1": 0.0323
+  },
+  "test_class_balance": {
+    "0": 0.9677,
+    "1": 0.0323
+  },
+  "altman_zscore_raw_stats": {
+    "count": 6819.0,
+    "mean": 4.123,
+    "std": 0.275,
+    "min": 3.179,
+    "25%": 3.954,
+    "50%": 4.11,
+    "75%": 4.284,
+    "max": 5.126
+  },
+  "note": "Features are pre-normalized by dataset provider; literal 1968 Altman thresholds do not apply (see comments in script). Using ALTMAN_5 logistic-regression baseline instead.",
+  "literal_threshold_flagged_as_distress": 0
+}
