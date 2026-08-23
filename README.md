@@ -5,7 +5,7 @@ financial statement ratios — built on real-world imbalanced data, benchmarked
 against classical finance theory, made interpretable with SHAP, and deployed as
 an interactive Streamlit dashboard.
 
-**[Live Demo](#)** • **[Dataset Source](https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction)**
+**[Live Demo](https://corporate-bankruptcy-prediction.streamlit.app/)** • **[Dataset Source](https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction)**
 
 ---
 
